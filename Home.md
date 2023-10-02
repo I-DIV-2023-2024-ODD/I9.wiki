@@ -6,24 +6,25 @@ To make an **automatic trash collector and compressor** for a waste management a
 |SL.No|Questions|Answer|Objective/Function/Constraint|
 |-----|---------|------|-----------------------------|
 |1.|Should the machine be automatic or manual|The machine should be semiautomatic|Objective|
-|2.||||
-|3.||||
-|4.||||
-|5.||||
-|6.||||
-|7.||||
-|8.||||
-|9.||||
-|10.||||
+|2.|What products can i find|Snacks,Beveragesand,cold dring and more|Function|
+|3.|How do i select products?|Press the button corresponding to your choice|Function|
+|4.|Machine should be fixed or portable|the should be portable|Objective| 
+|5.|Can vending machine accept different Payment method|The machine need to support various payment method like cash,online,coins,debit/credit etc|Constrains|
+|6.|What security measures are in place to prevent from theft|Vending machine often have security features such as locks,alarmsand cameras to deter theft|Constrains|
+|7.|What's the maintenance should be|Regular cleaning,refilling of items and repairs|Function|
+|8.|How much does it cost|less than 5000|Function|
+|9.|What should be the size of machine|6ft*7ft|Constrain|
+|10.|How does a vending machine handle incorrect payment can a machine give change |Yes,it can change in form of cash,coins etc when coustmer overpays|Objective|
+|11.|What happends if a vending machine is out of stock|If machiune runs out of stock for a particular item, it should display an "out of stock" message and prevent customers from selecting that item it's restocked||
 
 ## 1.2 Basic Survey and requirements
               Table 2: Observation from a literature survey
 
 |SL.No|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
-|1.|||
-|2.|||
-|3.|||
+|1.|Location|Identify suitable loction based on foot traffic and target audience|
+|2.|Remote Monitoring|Install sensor for real-time monitoring of inventory level and machine health|
+|3.|Electricity|provided electricity 24*7 hours|
 |4.|||
 |5.|||
 ## 1.3 Identifying Client's Objectives
