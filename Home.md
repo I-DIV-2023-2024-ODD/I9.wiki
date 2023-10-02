@@ -5,7 +5,7 @@ To make an **automatic trash collector and compressor** for a waste management a
 
 |SL.No|Questions|Answer|Objective/Function/Constraint|
 |-----|---------|------|-----------------------------|
-|1.|hi|bye|objective|
+|1.||||
 |2.||||
 |3.||||
 |4.||||
