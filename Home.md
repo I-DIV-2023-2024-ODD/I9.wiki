@@ -25,8 +25,8 @@ To make an **semiautomatic vending machine**"z-company".
 |1.|Location|Identify suitable loction based on foot traffic and target audience|
 |2.|Remote Monitoring|Install sensor for real-time monitoring of inventory level and machine health|
 |3.|Electricity|provided electricity 24*7 hours|
-|4.|||
-|5.|||
+|4.|Security|Protect customer payment information and machine data to ensure privacy|
+|5.|Payment Options|Accept multiple payment methods and contactless options|
 ## 1.3 Identifying Client's Objectives
 step1: Prepare a list of design objects
             Table 3: Objectives identified
