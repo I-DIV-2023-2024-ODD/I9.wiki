@@ -14,7 +14,7 @@ To make an **semiautomatic vending machine**"z-company".
 |7.|What's the maintenance should be|Regular cleaning,refilling of items and repairs|Function|
 |8.|How much does it cost|less than 5000|Function|
 |9.|What should be the size of machine|6ft*7ft|Constrain|
-|10.|How does a vending machine handle incorrect payment can a machine give change |Yes,it can change in form of cash,coins etc when coustmer overpays|Objective|
+|10.|How does a vending machine handle incorrect payment can a machine give change |Yes,it can change in form of cash,coins etc when customer overpays|Objective|
 |11.|What happends if a vending machine is out of stock|If machiune runs out of stock for a particular item, it should display an "out of stock" message and prevent customers from selecting that item it's restocked||
 
 ## 1.2 Basic Survey and requirements
@@ -33,8 +33,8 @@ step1: Prepare a list of design objects
 
 |SL.no|Objectives|
 |-----|----------|
-|01||
-|02||
+|01|Machine should be semiautomatic|
+|02|Machine should be portable|
 |03||
 |04||
 ### Problem definition version 1.1:-
