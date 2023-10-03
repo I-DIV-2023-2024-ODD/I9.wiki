@@ -1,5 +1,5 @@
 # Need Statement:
-To make an **automatic trash collector and compressor** for a waste management agency named "z-company".
+To make an **semiautomatic vending machine**"z-company".
 ## 1.1 Questions and answer
                      Table 1: Questions and answers
 
