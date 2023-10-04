@@ -12,7 +12,7 @@ To make an **semiautomatic vending machine**"z-company".
 |5.|Can vending machine accept different Payment method|The machine need to support various payment method like cash,online,coins,debit/credit etc|Constrains|
 |6.|What security measures are in place to prevent from theft|Vending machine often have security features such as locks,alarmsand cameras to deter theft|Constrains|
 |7.|What's the maintenance should be|Regular cleaning,refilling of items and repairs|Function|
-|8.|How much does it cost|less than 50000|Function|
+|8.|How much does it cost|less than 8000|constrain|
 |9.|What should be the size of machine|6ft*7ft|Constrain|
 |10.|How does a vending machine handle incorrect payment can a machine give change |Yes,it can change in form of cash,coins etc when customer overpays|Objective|
 |11.|What happends if a vending machine is out of stock|If machiune runs out of stock for a particular item, it should display an "out of stock" message and prevent customers from selecting that item it's restocked||
@@ -46,15 +46,13 @@ step 1: Prepare a list of design constraints
 |SL.No|Constraints|
 |-----|-----------|
 |01|Machine should have multiple payment options|
-|02||
+|02|Machine should be transported to respective location|
 |03|Dimensions-6ft*7ft|
 |04|Maintenance|
-|05|Machine should have limited weight and capacity|
-|06|There should be proper power supply|
-|07||
-|08||
-|09||
+|05|Machine should have limited weight|
+
 ### Problem definition version 1.2:-
+Design a semi-automic vending machine, machine provides multiple payment options with good maintenance with limited weight within dimension of 6ft*7ft even machine is transported to respective location.   
 
 ## 1.5 Establish Functions
 Step 1:Prepare a list of design functions
@@ -62,10 +60,10 @@ Step 1:Prepare a list of design functions
 
 |SL.No|Functions|
 |-----|---------|
-|01||
-|02||
-|03||
-|04||
-|05||
+|01|Loading products in machine|
+|02|Dispenses items|
+|03|scan the QR code|
+|04|It should pic-up box with drop sensor|
 
 ### Problem definition version 1.3:-
+Machine should have a good capacity for loading products and dispense items quickely, it scans the code and gives the bill with a quick pic-up box with sensors.
