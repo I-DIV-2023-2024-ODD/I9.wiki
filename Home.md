@@ -1,5 +1,5 @@
 # Need Statement:
-To make an **semiautomatic vending machine**"z-company".
+"The vending machine dispenses snacks and drinks with just a push of button!### "
 ## 1.1 Questions and answer
                      Table 1: Questions and answers
 
