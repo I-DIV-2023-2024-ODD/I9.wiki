@@ -50,7 +50,7 @@ step 1: Prepare a list of design constraints
 |03|Dimensions-6ft*7ft|
 |04|Maintenance|
 |05|Machine should have limited weight and capacity|
-|06||
+|06|There should be proper power supply|
 |07||
 |08||
 |09||
