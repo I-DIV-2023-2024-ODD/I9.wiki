@@ -12,10 +12,9 @@
 |5.|Can vending machine accept different Payment method|The machine need to support various payment method like cash,online,coins,debit/credit etc|Constrains|
 |6.|What security measures are in place to prevent from theft|Vending machine often have security features such as locks,alarmsand cameras to deter theft|Constrains|
 |7.|What's the maintenance should be|Regular cleaning,refilling of items and repairs|Function|
-|8.|How much does it cost|less than 8000|constrain|
+|8.|How much does it cost|less than 5000|constrain|
 |9.|What should be the size of machine|6ft*7ft|Constrain|
 |10.|How does a vending machine handle incorrect payment can a machine give change |Yes,it can change in form of cash,coins etc when customer overpays|Objective|
-|11.|What happends if a vending machine is out of stock|If machiune runs out of stock for a particular item, it should display an "out of stock" message and prevent customers from selecting that item it's restocked||
 
 ## 1.2 Basic Survey and requirements
               Table 2: Observation from a literature survey
