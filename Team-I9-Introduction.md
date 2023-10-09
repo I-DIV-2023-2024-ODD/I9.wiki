@@ -1,12 +1,11 @@
 ## Introduction to Teammates
-
-
-
+  
+        
 
 
 |SL.NO|Name|Roll.No|Photo |
 |-----|----|-------|-----  |
-|1.|Pratiksha Magadum|913||
+|1.||||
 |2.|Samarth Badavanache|923||
 |3.|Maruti Pujar|937||
-|4.||||
+|4.|Pratiksha Magadum|913|
