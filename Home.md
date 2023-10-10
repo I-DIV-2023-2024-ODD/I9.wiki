@@ -51,7 +51,7 @@ step 1: Prepare a list of design constraints
 |05|Machine should have limited weight|
 
 ### Problem definition version 1.2:-
-Design a semi-automic vending machine, machine provides multiple payment options with good maintenance with limited weight within dimension of 6ft*7ft even machine is transported to respective location.   
+Design a semi-automatic vending machine, machine provides multiple payment options with good maintenance with limited weight within dimension of 6ft*7ft even machine is transported to respective location.   
 
 ## 1.5 Establish Functions
 Step 1:Prepare a list of design functions
@@ -65,4 +65,4 @@ Step 1:Prepare a list of design functions
 |04|It should pic-up box with drop sensor|
 
 ### Problem definition version 1.3:-
-Machine should have a good capacity for loading products and dispense items quickely, it scans the code and gives the bill with a quick pic-up box with sensors.
+Design a semi-automatic vending Machine, machine should have a good capacity for loading products and dispense items quickely, it scans the code and gives the bill with a quick pic-up box with sensors.
