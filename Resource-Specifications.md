@@ -5,7 +5,7 @@ github.com
 
 MOTOR SIZING
 
-i) To Calculate Torque:-
+#### i) To Calculate Torque:-
 
 As we know that, Torque(T)=Fxr
 
@@ -17,7 +17,7 @@ F= µ x m
 
 But,
 
-Total Mass(m)= m1+m2+m3+m4
+##### Total Mass(m)= m1+m2+m3+m4
 
 (m1,m2,m3,m4 are the masses of individual
 
@@ -39,7 +39,7 @@ F= 0.7 X [0.01+0.56+0.203+0.26]
 
 F=0.7 x 1.03
 
-F=0.721 N/m
+##### F=0.721 N/m
 
 As,
 
