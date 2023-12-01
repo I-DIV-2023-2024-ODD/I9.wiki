@@ -1,9 +1,9 @@
-Assuming that machine works for 5 hours a day
+## Assuming that machine works for 5 hours a day
 
 carbon footprint is amount of carbon-di-oxide released into atmosphere as a result of activity
 carbon emission factor is considered as 0.85 kg of co2/year
 
-## 1.Total usage in a day = 12w*5h
+####  1.Total usage in a day = 12w*5h
 
 =60wh
 
