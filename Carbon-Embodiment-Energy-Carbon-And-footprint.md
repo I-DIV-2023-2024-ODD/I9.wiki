@@ -13,11 +13,13 @@ CARBON FOOTPRINT CALCULATION
 =0.06 kwh
 
 2.yearly usage =0.06*300 days
+
 =18kwh
 
-3.assuming cost of energy is Rs8/kwh
+3.assuming cost of energy is Rs8/kwh 
 
 yearly money spent = 18kwh*Rs8
+
 =Rs144/-
 
 4.we have carbon emission factor as 0.85kg of co2/year
@@ -25,4 +27,4 @@ yearly money spent = 18kwh*Rs8
 = 18 kwh*0.85 kg of co2/ year
 =15.3 kg of co2
 
-therefore carbon emission by vending machine is 15.3 kg of co2 per year
+Therefore carbon emission by vending machine is 15.3 kg of co2 per year
