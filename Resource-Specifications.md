@@ -4,8 +4,11 @@ For dc motor:
 
 for Vertical rack and pinion;
 
- To calculate torqe:-
-As we know that, torqe(T)=F x r
+ To calculate torque:-
+
+1.Vertical
+
+As we know that, torque(T)=F x r
 
 MOTOR SIZING
 
@@ -58,14 +61,13 @@ Total Torque 0.721x 2.8
 
 ### T=8.072kg/cm
 
+#
 By comparing the torque to the rpm motor chart, we get
 
-Motor used should be approx 100
+## Motor used should be~100RPM Motor 
 
-RPM Motor
-
-### POWER ADAPTION
-POWER ADAPTION CALCULATIONS
+# 
+## POWER ADAPTION CALCULATIONS
 
 |component|Quantlity|Current|Total Current|
 |-------------|--------|-------|------------|
