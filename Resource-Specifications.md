@@ -1,7 +1,6 @@
 # MOTAR SIZING:
   ## To calculate torqe:-
 As we know that, torqe(T)=F x r
-github.com
 
 MOTOR SIZING
 
