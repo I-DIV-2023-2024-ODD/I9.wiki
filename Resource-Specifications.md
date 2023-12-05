@@ -77,7 +77,6 @@ By comparing the torque to the rpm motor chart, we get
 Total current = 0.4 + 1 . 2.2A
 
 #### Total Current = 2.2A
-
 Therefore,
 
 Power (P) = V * 1
@@ -85,5 +84,7 @@ Power (P) = V * 1
 = 12V * 2.2
 
 #### = 13.44W
-* * 
-***
+
+As power is 13.440we use 12V,2A,2 adapters
+
+
