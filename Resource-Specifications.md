@@ -1,5 +1,10 @@
-# MOTAR SIZING:
-  ## To calculate torqe:-
+# Motor Selection
+
+For dc motor:
+
+for Vertical rack and pinion;
+
+ To calculate torqe:-
 As we know that, torqe(T)=F x r
 
 MOTOR SIZING
@@ -78,3 +83,5 @@ Power (P) = V * 1
 = 12V * 2.2
 
 #### = 13.44W
+* * 
+***
