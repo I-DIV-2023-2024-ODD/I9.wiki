@@ -18,7 +18,7 @@ CARBON FOOTPRINT CALCULATION
 3.assuming cost of energy is Rs8/kwh
 
 yearly money spent = 18kwh*Rs8
-=Rs144
+=Rs144/-
 
 4.we have carbon emission factor as 0.85kg of co2/year
 
