@@ -83,7 +83,7 @@ Power (P) = V * 1
 
 = 12V * 2.2
 
-#### = 13.44W
+= 13.44W
 
 As power is 13.440we use 12V,2A,2 adapters
 
