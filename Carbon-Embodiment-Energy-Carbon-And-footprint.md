@@ -25,4 +25,4 @@ yearly money spent = 18kwh*Rs8
 = 18 kwh*0.85 kg of co2/ year
 =15.3 kg of co2
 
-therefore carbon emission by vegetable cutting machine is 15.3 kg of co2 per year
+therefore carbon emission by vending machine is 15.3 kg of co2 per year
