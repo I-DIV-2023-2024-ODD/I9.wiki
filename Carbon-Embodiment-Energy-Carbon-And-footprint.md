@@ -1,6 +1,6 @@
 CARBON FOOTPRINT CALCULATION
 
-### Assuming that machine works for 5 hours a day
+#### Assuming that machine works for 5 hours a day
 
 1.carbon footprint is amount of co2 released into atmosphere as a result of activity.
 
