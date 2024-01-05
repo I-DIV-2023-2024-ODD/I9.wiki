@@ -13,6 +13,9 @@
 ***
 **Circuit Diagram:-**
 
+![WhatsApp Image 2024-01-01 at 14 00 56_cba8fe97](https://github.com/I-DIV-2023-2024-ODD/I9/assets/147503813/dd7d2978-8f16-4be3-bce7-1045e630ad6c)
+
+
 
 
 
